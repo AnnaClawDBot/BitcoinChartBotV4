@@ -1,5 +1,12 @@
-*.png
-*.csv
+# Ignore Python artifacts
 __pycache__/
 venv/
 .env
+*.pyc
+
+# But track specific files in charts/ and data/
+!charts/*.png
+!data/*.csv
+
+# OS files
+.DS_Store
